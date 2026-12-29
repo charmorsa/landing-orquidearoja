@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "orquidea-roja",
+  "name": "orquidearoja",
   "account_id": "32cea642cc2d5a6d080b378c520ac069",
   "main": "worker.js",
   "compatibility_date": "2026-12-29",
